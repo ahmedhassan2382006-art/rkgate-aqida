@@ -16,7 +16,7 @@
    "bytes": 166170149,
    "files": [
     {
-     "title": "0 3",
+     "title": "مقتطف عربي غير مصنّف رقم 1",
      "author": "1 1 4 E",
      "year": "",
      "source": "",
@@ -28,7 +28,7 @@
      "path": "_/0-3-26248.txt"
     },
     {
-     "title": "0 3 ۷ 1۳ 7",
+     "title": "مقتطف عربي غير مصنّف رقم 2",
      "author": "6 بل +1 0",
      "year": "",
      "source": "",
@@ -40,7 +40,7 @@
      "path": "_/0-3-7-13-7-29917.txt"
     },
     {
-     "title": "٠",
+     "title": "مقتطف عربي غير مصنّف رقم 3",
      "author": ",",
      "year": "",
      "source": "",
@@ -52,8 +52,8 @@
      "path": "_/0-30846.txt"
     },
     {
-     "title": "0000 2",
-     "author": "",
+     "title": "مقتطف عربي غير مصنّف رقم 4",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -61,7 +61,8 @@
      "bytes": 76290,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "_/0000-2-30850.txt"
+     "path": "_/0000-2-30850.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "000445_الجزء_الاول_الثامن_من_كتاب_المواقف",
@@ -76,7 +77,7 @@
      "path": "_/000445-aljz-alawl-althamn-mn-ktab-almwaqf-24310.txt"
     },
     {
-     "title": "005283 - المواقف فى علم الكلام",
+     "title": "المواقف فى علم الكلام",
      "author": "عضد الدين الإيجي، عبد الرحمن بن أحمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-005283",
@@ -101,7 +102,7 @@
     },
     {
      "title": "0١‏ 9 00 للك",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -109,7 +110,8 @@
      "bytes": 1415439,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part13",
-     "path": "_/01-9-00-llk-16332.txt"
+     "path": "_/01-9-00-llk-16332.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "010200_الجزء_الاول_الثامن_من_كتاب_المواقف",
@@ -160,7 +162,7 @@
      "path": "_/010258-aljz-alawl-althamn-mn-ktab-almwaqf-24316.txt"
     },
     {
-     "title": "019056 - شرح العقيدة الواسطية",
+     "title": "شرح العقيدة الواسطية",
      "author": "هراس، محمد خليل",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-019056",
@@ -184,7 +186,7 @@
      "path": "_/019092-mftah-dar-alsaada-w-mnshwr-wlaya-alalm-w-alarada-24318.txt"
     },
     {
-     "title": "019111 - الاسلام - عقيدة و منهاج",
+     "title": "الاسلام - عقيدة و منهاج",
      "author": "الشعراوى، محمد متولى",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-019111",
@@ -196,7 +198,7 @@
      "path": "_/019111-alaslam-aqyda-w-mnhaj-24286.txt"
     },
     {
-     "title": "019119 - قاضى مير على الهداية",
+     "title": "قاضى مير على الهداية",
      "author": "مطبعة الحاج حسين افندى",
      "year": "1878",
      "source": "https://archive.org/details/AAlexandrina-019119",
@@ -208,7 +210,7 @@
      "path": "_/019119-qada-myr-ala-alhdaya-24319.txt"
     },
     {
-     "title": "019148 - احياء علوم الدين",
+     "title": "احياء علوم الدين",
      "author": "الغزالي، أبو حامد محمد بن محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-019148",
@@ -220,7 +222,7 @@
      "path": "_/019148-ahya-alwm-aldyn-24320.txt"
     },
     {
-     "title": "019638 - احياء علوم الدين",
+     "title": "احياء علوم الدين",
      "author": "الحافظ العراقي، عبد الرحيم بن الحسين",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-019638",
@@ -232,7 +234,7 @@
      "path": "_/019638-ahya-alwm-aldyn-24321.txt"
     },
     {
-     "title": "019680 - احياء علوم الدين",
+     "title": "احياء علوم الدين",
      "author": "الحافظ العراقي، عبد الرحيم بن الحسين",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-019680",
@@ -244,7 +246,7 @@
      "path": "_/019680-ahya-alwm-aldyn-24322.txt"
     },
     {
-     "title": "019681 - احياء علوم الدين",
+     "title": "احياء علوم الدين",
      "author": "الحافظ العراقي، عبد الرحيم بن الحسين",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-019681",
@@ -256,7 +258,7 @@
      "path": "_/019681-ahya-alwm-aldyn-24323.txt"
     },
     {
-     "title": "019682 - احياء علوم الدين",
+     "title": "احياء علوم الدين",
      "author": "الحافظ العراقي، عبد الرحيم بن الحسين",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-019682",
@@ -268,7 +270,7 @@
      "path": "_/019682-ahya-alwm-aldyn-24324.txt"
     },
     {
-     "title": "019686 - احياء علوم الدين",
+     "title": "احياء علوم الدين",
      "author": "الحافظ العراقي، عبد الرحيم بن الحسين",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-019686",
@@ -280,7 +282,7 @@
      "path": "_/019686-ahya-alwm-aldyn-24325.txt"
     },
     {
-     "title": "019692 - النورسى - متكلم العصر الحديث",
+     "title": "النورسى - متكلم العصر الحديث",
      "author": "عبد الحميد، محسن",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-019692",
@@ -316,7 +318,7 @@
      "path": "_/019722-aljz-alawl-althamn-mn-ktab-almwaqf-24327.txt"
     },
     {
-     "title": "021840 - المواقف فى علم الكلام",
+     "title": "المواقف فى علم الكلام",
      "author": "عضد الدين الإيجي، عبد الرحمن بن أحمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-021840",
@@ -400,7 +402,7 @@
      "path": "_/029552-aljz-alawl-althamn-mn-ktab-almwaqf-24329.txt"
     },
     {
-     "title": "032279 - الاسلام عقيدة وشريعة",
+     "title": "الاسلام عقيدة وشريعة",
      "author": "شلتوت، محمود",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-032279",
@@ -424,7 +426,7 @@
      "path": "_/033477-lqta-alajlan-mma-tms-ala-marfth-haja-alansan-wf-mm-al-24216.txt"
     },
     {
-     "title": "037474 - الماركسية",
+     "title": "الماركسية",
      "author": "يونس، جورج",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-037474",
@@ -436,7 +438,7 @@
      "path": "_/037474-almarksya-24217.txt"
     },
     {
-     "title": "037556 - الاشتراكية",
+     "title": "الاشتراكية",
      "author": "بورجان، جورج",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-037556",
@@ -556,7 +558,7 @@
      "path": "_/075063-ktab-mrhm-alall-almadla-fa-dfa-alshbh-walrd-ala-almat-24226.txt"
     },
     {
-     "title": "086206 - رسالة التنزيه لاعمال الشبيه",
+     "title": "رسالة التنزيه لاعمال الشبيه",
      "author": "الأمين، محسن",
      "year": "1347",
      "source": "https://archive.org/details/AAlexandrina-086206",
@@ -568,7 +570,7 @@
      "path": "_/086206-rsala-altnzyh-laamal-alshbyh-24227.txt"
     },
     {
-     "title": "086262 - الصراع بين الاسلام والوثنية",
+     "title": "الصراع بين الاسلام والوثنية",
      "author": "القصيمى، عبد الله على",
      "year": "1357",
      "source": "https://archive.org/details/AAlexandrina-086262",
@@ -580,7 +582,7 @@
      "path": "_/086262-alsraa-byn-alaslam-walwthnya-24228.txt"
     },
     {
-     "title": "090764 - شرح العقيدة الطحاوية",
+     "title": "شرح العقيدة الطحاوية",
      "author": "الالبانى، محمد ناصر الدين",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-090764",
@@ -592,7 +594,7 @@
      "path": "_/090764-shrh-alaqyda-althawya-24289.txt"
     },
     {
-     "title": "091165 - كتاب التوحيد",
+     "title": "كتاب التوحيد",
      "author": "السعدى، عبد الرحمن بن ناصر",
      "year": "1390",
      "source": "https://archive.org/details/AAlexandrina-091165",
@@ -616,7 +618,7 @@
      "path": "_/091189-ara-aba-bkr-bn-alarba-alklamya-24290.txt"
     },
     {
-     "title": "091196 - رسالة التوحيد",
+     "title": "رسالة التوحيد",
      "author": "رضا، محمد رشيد",
      "year": "1353",
      "source": "https://archive.org/details/AAlexandrina-091196",
@@ -652,7 +654,7 @@
      "path": "_/092294-tarykh-aljmayat-alsrya-walhrkat-alhdama-fa-almshrq-24229.txt"
     },
     {
-     "title": "094477 - الشيعة واهل البيت",
+     "title": "الشيعة واهل البيت",
      "author": "ظهير، إحسان إلهي",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-094477",
@@ -676,7 +678,7 @@
      "path": "_/094684-alhrkat-alsrya-fa-alaslam-rya-asrya-24231.txt"
     },
     {
-     "title": "094762 - المنية والامل",
+     "title": "المنية والامل",
      "author": "المهدي لدين الله، أحمد بن يحيى",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-094762",
@@ -700,7 +702,7 @@
      "path": "_/095410-aldrr-alsnya-fa-alrd-ala-alwhabya-24233.txt"
     },
     {
-     "title": "095957 - الفكر الاقتصادى",
+     "title": "الفكر الاقتصادى",
      "author": "زويج، فرديناند",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-095957",
@@ -821,7 +823,7 @@
     },
     {
      "title": "1-1 وشم",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -829,10 +831,11 @@
      "bytes": 866910,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "_/1-1-wshm-29911.txt"
+     "path": "_/1-1-wshm-29911.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
-     "title": "1",
+     "title": "مقتطف عربي غير مصنّف رقم 5",
      "author": "0",
      "year": "",
      "source": "",
@@ -844,7 +847,7 @@
      "path": "_/1-29893.txt"
     },
     {
-     "title": "1",
+     "title": "مقتطف عربي غير مصنّف رقم 6",
      "author": "ل ّ",
      "year": "",
      "source": "",
@@ -916,7 +919,7 @@
      "path": "_/105449-mkhtsr-alswaaq-almrsla-ala-aljhmya-walmatla-24241.txt"
     },
     {
-     "title": "105479 - كتاب علم التوحيد",
+     "title": "كتاب علم التوحيد",
      "author": "اللنجاوى، قاسم بن احمد بن محمد",
      "year": "1340",
      "source": "https://archive.org/details/AAlexandrina-105479",
@@ -940,7 +943,7 @@
      "path": "_/106543-mftah-dar-alsaada-wmnshwr-wlaya-alalm-walarada-24338.txt"
     },
     {
-     "title": "106653 - احياء علوم الدين",
+     "title": "احياء علوم الدين",
      "author": "الحافظ العراقي، عبد الرحيم بن الحسين",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-106653",
@@ -952,7 +955,7 @@
      "path": "_/106653-ahya-alwm-aldyn-24339.txt"
     },
     {
-     "title": "106656 - احياء علوم الدين",
+     "title": "احياء علوم الدين",
      "author": "الحافظ العراقي، عبد الرحيم بن الحسين",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-106656",
@@ -964,7 +967,7 @@
      "path": "_/106656-ahya-alwm-aldyn-24340.txt"
     },
     {
-     "title": "106667 - احياء علوم الدين",
+     "title": "احياء علوم الدين",
      "author": "الحافظ العراقي، عبد الرحيم بن الحسين",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-106667",
@@ -976,7 +979,7 @@
      "path": "_/106667-ahya-alwm-aldyn-24341.txt"
     },
     {
-     "title": "106669 - احياء علوم الدين",
+     "title": "احياء علوم الدين",
      "author": "الحافظ العراقي، عبد الرحيم بن الحسين",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-106669",
@@ -988,7 +991,7 @@
      "path": "_/106669-ahya-alwm-aldyn-24342.txt"
     },
     {
-     "title": "106678 - احياء علوم الدين",
+     "title": "احياء علوم الدين",
      "author": "الحافظ العراقي، عبد الرحيم بن الحسين",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-106678",
@@ -1012,7 +1015,7 @@
      "path": "_/107402-alfkr-alsyasa-walhkm-fa-alaslam-24242.txt"
     },
     {
-     "title": "107629 - بين الشيوعية والاسلام",
+     "title": "بين الشيوعية والاسلام",
      "author": "خفاجى، محمد عبد المنعم",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-107629",
@@ -1036,7 +1039,7 @@
      "path": "_/107742-ktab-almll-walnhl-book-of-religions-and-philosophical-24243.txt"
     },
     {
-     "title": "109011 - كتاب اصول الدين",
+     "title": "كتاب اصول الدين",
      "author": "عبد القادر البغدادي، عبد القاهر بن طاهر",
      "year": "1928",
      "source": "https://archive.org/details/AAlexandrina-109011",
@@ -1048,7 +1051,7 @@
      "path": "_/109011-ktab-aswl-aldyn-24344.txt"
     },
     {
-     "title": "109216 - كتاب اصول الدين",
+     "title": "كتاب اصول الدين",
      "author": "عبد القادر البغدادي، عبد القاهر بن طاهر",
      "year": "1928",
      "source": "https://archive.org/details/AAlexandrina-109216",
@@ -1108,7 +1111,7 @@
      "path": "_/123896-alfkr-alsyasa-walhkm-fa-alaslam-24245.txt"
     },
     {
-     "title": "126555 - عقيدة المؤمن",
+     "title": "عقيدة المؤمن",
      "author": "الجزائرى، ابو بكر جابر",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-126555",
@@ -1132,7 +1135,7 @@
      "path": "_/128194-hdha-ktab-slh-alakhwan-mn-ahl-alayman-wbyan-aldyn-alq-24246.txt"
     },
     {
-     "title": "131395 - كتاب الاربعين فى اصول الدين",
+     "title": "كتاب الاربعين فى اصول الدين",
      "author": "الرازي، محمد بن عمر",
      "year": "1353",
      "source": "https://archive.org/details/AAlexandrina-131395",
@@ -1168,7 +1171,7 @@
      "path": "_/135596-mbad-alqanwn-aldstwra-almsra-walmqarn-24247.txt"
     },
     {
-     "title": "137548 - فقه الاكبر",
+     "title": "فقه الاكبر",
      "author": "البزدوي، علي بن محمد",
      "year": "1279",
      "source": "https://archive.org/details/AAlexandrina-137548",
@@ -1264,7 +1267,7 @@
      "path": "_/140043-ktab-alfrq-byn-alfrq-wbyan-alfrqa-alnajya-mnhm-24251.txt"
     },
     {
-     "title": "140186 - عصر الخرافة الذى نعيش فيه",
+     "title": "عصر الخرافة الذى نعيش فيه",
      "author": "شتلبر، جستاف",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-140186",
@@ -1276,7 +1279,7 @@
      "path": "_/140186-asr-alkhrafa-aldha-naysh-fyh-24252.txt"
     },
     {
-     "title": "140194 - عصر الخرافة الذى نعيش فيه",
+     "title": "عصر الخرافة الذى نعيش فيه",
      "author": "شتلبر، جستاف",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-140194",
@@ -1336,7 +1339,7 @@
      "path": "_/141455-albaath-ala-ankar-albda-walhwadth-24255.txt"
     },
     {
-     "title": "142304 - كتاب قوانين حكم الاشراق",
+     "title": "كتاب قوانين حكم الاشراق",
      "author": "الشعراني، عبد الوهاب بن أحمد",
      "year": "1891",
      "source": "https://archive.org/details/AAlexandrina-142304",
@@ -1348,7 +1351,7 @@
      "path": "_/142304-ktab-qwanyn-hkm-alashraq-24256.txt"
     },
     {
-     "title": "142319 - كتاب الفوز الاصغر",
+     "title": "كتاب الفوز الاصغر",
      "author": "مسكويه، أحمد بن محمد",
      "year": "1901",
      "source": "https://archive.org/details/AAlexandrina-142319",
@@ -1372,7 +1375,7 @@
      "path": "_/142348-hashya-ala-shrh-jlal-aldyn-aldwana-alsdyqa-24257.txt"
     },
     {
-     "title": "142430 - حاشية على شرح ام البراهين",
+     "title": "حاشية على شرح ام البراهين",
      "author": "الدسوقي، محمد بن أحمد",
      "year": "1924",
      "source": "https://archive.org/details/AAlexandrina-142430",
@@ -1408,7 +1411,7 @@
      "path": "_/142930-ktab-alryad-fa-alhkm-byn-alsadyn-sahba-alaslah-walnsr-24258.txt"
     },
     {
-     "title": "143149 - مختصر كتاب الفرق بين الفرق",
+     "title": "مختصر كتاب الفرق بين الفرق",
      "author": "عبد القادر البغدادي، عبد القاهر بن طاهر",
      "year": "1924",
      "source": "https://archive.org/details/AAlexandrina-143149",
@@ -1420,7 +1423,7 @@
      "path": "_/143149-mkhtsr-ktab-alfrq-byn-alfrq-24259.txt"
     },
     {
-     "title": "143305 - شرح العقائد النسفية",
+     "title": "شرح العقائد النسفية",
      "author": "التفتازاني، مسعود بن عمر",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-143305",
@@ -1444,7 +1447,7 @@
      "path": "_/143546-u200fhashya-lbhr-alalwm-wknz-almaarf-walfhwm-dha-aljn-24359.txt"
     },
     {
-     "title": "144036 - كتاب الاعتصام",
+     "title": "كتاب الاعتصام",
      "author": "الشاطبي، إبراهيم بن موسى",
      "year": "1913",
      "source": "https://archive.org/details/AAlexandrina-144036",
@@ -1456,7 +1459,7 @@
      "path": "_/144036-ktab-alaatsam-24260.txt"
     },
     {
-     "title": "144493 - العقائد النسفية",
+     "title": "العقائد النسفية",
      "author": "النسفي، أبو حفص عمر بن محمد",
      "year": "1908",
      "source": "https://archive.org/details/AAlexandrina-144493",
@@ -1468,7 +1471,7 @@
      "path": "_/144493-alaqad-alnsfya-24360.txt"
     },
     {
-     "title": "144985 - المذاهب السياسية المعاصرة",
+     "title": "المذاهب السياسية المعاصرة",
      "author": "ادهم، على",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-144985",
@@ -1648,7 +1651,7 @@
      "path": "_/155000-mwaza-almmnyn-mn-ahya-alwm-aldyn-24296.txt"
     },
     {
-     "title": "155048 - الفرق بين الفرق",
+     "title": "الفرق بين الفرق",
      "author": "عبد القادر البغدادي، عبد القاهر بن طاهر",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-155048",
@@ -1660,7 +1663,7 @@
      "path": "_/155048-alfrq-byn-alfrq-24297.txt"
     },
     {
-     "title": "155163 - عقيدة المؤمن",
+     "title": "عقيدة المؤمن",
      "author": "الجزائرى، ابو بكر جابر",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-155163",
@@ -1684,7 +1687,7 @@
      "path": "_/155452-aqyda-ahl-alsna-waljmaaa-fa-alshaba-wahl-albyt-w-ashr-24299.txt"
     },
     {
-     "title": "156957 - الموجز فى علم الاقتصاد",
+     "title": "الموجز فى علم الاقتصاد",
      "author": "بوليو، بول لروا",
      "year": "1913",
      "source": "https://archive.org/details/AAlexandrina-156957",
@@ -1744,7 +1747,7 @@
      "path": "_/160810-alkwkb-alwdah-fa-tarykh-alaslah-ala-ma-akhtrah-khd-ts-24270.txt"
     },
     {
-     "title": "160835 - كتاب الاعتصام",
+     "title": "كتاب الاعتصام",
      "author": "الشاطبي، إبراهيم بن موسى",
      "year": "1913",
      "source": "https://archive.org/details/AAlexandrina-160835",
@@ -1864,7 +1867,7 @@
      "path": "_/169158-alfsl-fa-almll-walahwa-walnhl-24277.txt"
     },
     {
-     "title": "177444 - عصر الخرافة الذى نعيش فيه",
+     "title": "عصر الخرافة الذى نعيش فيه",
      "author": "شتلبر، جستاف",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-177444",
@@ -1888,7 +1891,7 @@
      "path": "_/186080-shrh-alaqyda-alwastya-lshykh-alaslam-abn-tymya-24373.txt"
     },
     {
-     "title": "187880 - الادب ومذاهبه",
+     "title": "الادب ومذاهبه",
      "author": "مندور، محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-187880",
@@ -1900,7 +1903,7 @@
      "path": "_/187880-aladb-wmdhahbh-24279.txt"
     },
     {
-     "title": "187882 - كتاب لباب الاشارات",
+     "title": "كتاب لباب الاشارات",
      "author": "الرازي، محمد بن عمر",
      "year": "1908",
      "source": "https://archive.org/details/AAlexandrina-187882",
@@ -1924,7 +1927,7 @@
      "path": "_/187999-hashya-aldswqa-ala-am-albrahyn-24375.txt"
     },
     {
-     "title": "188848 - احياء علوم الدين",
+     "title": "احياء علوم الدين",
      "author": "طبانة، بدوى",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-188848",
@@ -1936,7 +1939,7 @@
      "path": "_/188848-ahya-alwm-aldyn-24376.txt"
     },
     {
-     "title": "191560 - مقالة فى الاسلام",
+     "title": "مقالة فى الاسلام",
      "author": "سال، جرجس",
      "year": "1913",
      "source": "https://archive.org/details/AAlexandrina-191560",
@@ -1948,7 +1951,7 @@
      "path": "_/191560-mqala-fa-alaslam-24280.txt"
     },
     {
-     "title": "191565 - كتاب الفوز الاصغر",
+     "title": "كتاب الفوز الاصغر",
      "author": "مسكويه، أحمد بن محمد",
      "year": "1907",
      "source": "https://archive.org/details/AAlexandrina-191565",
@@ -1996,7 +1999,7 @@
      "path": "_/193569-ktab-asas-altqdys-fa-alm-alklam-fa-thqyq-mdhhb-allh-t-24379.txt"
     },
     {
-     "title": "193574 - رسالة التوحيد",
+     "title": "رسالة التوحيد",
      "author": "عبده، محمد",
      "year": "1908",
      "source": "https://archive.org/details/AAlexandrina-193574",
@@ -2068,7 +2071,7 @@
      "path": "_/194231-hashya-abrahym-albyjwra-ala-mtn-alsnwsya-24384.txt"
     },
     {
-     "title": "194233 - كتاب اصول الدين",
+     "title": "كتاب اصول الدين",
      "author": "عبد القادر البغدادي، عبد القاهر بن طاهر",
      "year": "1928",
      "source": "https://archive.org/details/AAlexandrina-194233",
@@ -2080,7 +2083,7 @@
      "path": "_/194233-ktab-aswl-aldyn-24385.txt"
     },
     {
-     "title": "194481 - احياء علوم الدين",
+     "title": "احياء علوم الدين",
      "author": "طبانة، بدوى",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-194481",
@@ -2092,7 +2095,7 @@
      "path": "_/194481-ahya-alwm-aldyn-24386.txt"
     },
     {
-     "title": "199710 - احياء علوم الدين",
+     "title": "احياء علوم الدين",
      "author": "طبانة، بدوى",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-199710",
@@ -2116,7 +2119,7 @@
      "path": "_/199737-ktab-alantsar-w-alrd-ala-abn-alrwnda-almlhd-ma-qsd-b-24388.txt"
     },
     {
-     "title": "199753 - كتاب احياء علوم الدين",
+     "title": "كتاب احياء علوم الدين",
      "author": "العيدروس، عبد القادر بن شيخ",
      "year": "1908",
      "source": "https://archive.org/details/AAlexandrina-199753",
@@ -2128,8 +2131,8 @@
      "path": "_/199753-ktab-ahya-alwm-aldyn-24389.txt"
     },
     {
-     "title": "2",
-     "author": "",
+     "title": "مقتطف عربي غير مصنّف رقم 7",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2137,7 +2140,8 @@
      "bytes": 1783553,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "_/2-29924.txt"
+     "path": "_/2-29924.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "2 --- 5 0-6 9 د م 8س هم",
@@ -2164,7 +2168,7 @@
      "path": "_/200174-ktab-alaqwal-almrdya-fa-alrd-ala-alwhabya-aldrr-almnt-24283.txt"
     },
     {
-     "title": "235523 - كتاب التوحيد",
+     "title": "كتاب التوحيد",
      "author": "السعدى، عبد الرحمن بن ناصر",
      "year": "1390",
      "source": "https://archive.org/details/AAlexandrina-235523",
@@ -2188,7 +2192,7 @@
      "path": "_/3-2-yn-16341.txt"
     },
     {
-     "title": "3",
+     "title": "مقتطف عربي غير مصنّف رقم 8",
      "author": "0 24 1 2 1",
      "year": "",
      "source": "",
@@ -2201,7 +2205,7 @@
     },
     {
      "title": "3y",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2209,10 +2213,11 @@
      "bytes": 756442,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "_/3y-29908.txt"
+     "path": "_/3y-29908.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
-     "title": "4 - ا ل",
+     "title": "مقتطف عربي غير مصنّف رقم 9",
      "author": "وَبِأنَهُ فَدَاعِدٌ جالعل شه",
      "year": "",
      "source": "",
@@ -2224,7 +2229,7 @@
      "path": "_/4-a-l-29904.txt"
     },
     {
-     "title": "۴ © وچو",
+     "title": "مقتطف عربي غير مصنّف رقم 10",
      "author": "ل يطبجة",
      "year": "",
      "source": "",
@@ -2248,8 +2253,8 @@
      "path": "_/4ra-lisle-19071.txt"
     },
     {
-     "title": "--5 ا 2-74",
-     "author": "",
+     "title": "مقتطف عربي غير مصنّف رقم 11",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2257,7 +2262,8 @@
      "bytes": 2383045,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part13",
-     "path": "_/5-a-2-74-16340.txt"
+     "path": "_/5-a-2-74-16340.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "۶ ااا‎ 1 e",
@@ -2272,8 +2278,8 @@
      "path": "_/6-aaa-1-e-29947.txt"
     },
     {
-     "title": "7",
-     "author": "",
+     "title": "مقتطف عربي غير مصنّف رقم 12",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2281,11 +2287,12 @@
      "bytes": 1860732,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part13",
-     "path": "_/7-16354.txt"
+     "path": "_/7-16354.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
-     "title": "7",
-     "author": "",
+     "title": "مقتطف عربي غير مصنّف رقم 13",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2293,11 +2300,12 @@
      "bytes": 16850,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part12",
-     "path": "_/7-17469.txt"
+     "path": "_/7-17469.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
-     "title": "۸",
-     "author": "",
+     "title": "مقتطف عربي غير مصنّف رقم 14",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2305,11 +2313,12 @@
      "bytes": 2485438,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part15",
-     "path": "_/8-26253.txt"
+     "path": "_/8-26253.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "9 قي» ,",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2317,7 +2326,8 @@
      "bytes": 400939,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "_/9-qy-29892.txt"
+     "path": "_/9-qy-29892.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     }
    ]
   },
@@ -2340,7 +2350,7 @@
     },
     {
      "title": "ا",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2348,7 +2358,8 @@
      "bytes": 94007,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part13",
-     "path": "a/a-16350.txt"
+     "path": "a/a-16350.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "ا",
@@ -2388,7 +2399,7 @@
     },
     {
      "title": "کا راشان نسار ;",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2396,7 +2407,8 @@
      "bytes": 1736193,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part14",
-     "path": "a/a-rashan-nsar-19070.txt"
+     "path": "a/a-rashan-nsar-19070.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "ا سے",
@@ -2448,7 +2460,7 @@
     },
     {
      "title": "اا قار ل",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2456,7 +2468,8 @@
      "bytes": 379098,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "a/aa-qar-l-29902.txt"
+     "path": "a/aa-qar-l-29902.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "أعلام الدين في صفات المؤمنين",
@@ -2472,7 +2485,7 @@
     },
     {
      "title": "اأمتوفق سنة 96 ه",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2480,7 +2493,8 @@
      "bytes": 163717,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part13",
-     "path": "a/aamtwfq-sna-96-h-16352.txt"
+     "path": "a/aamtwfq-sna-96-h-16352.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "اعتماد بنفس",
@@ -2604,7 +2618,7 @@
     },
     {
      "title": "Ajbīyah. al Salām la ki yā Maryam. [أجبية]. السلام لك يا مريم",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1650",
      "source": "",
      "quality": null,
@@ -2612,7 +2626,8 @@
      "bytes": 89358,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "a/ajbiyah-al-salam-la-ki-ya-maryam-ajbya-alslam-lk-ya-mrym-09799.txt"
+     "path": "a/ajbiyah-al-salam-la-ki-ya-maryam-ajbya-alslam-lk-ya-mrym-09799.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "اجتماع الجيوش الإسلامية على غزو المعطلة والجهمية اجتماع الجيوش الإسلامية",
@@ -2676,7 +2691,7 @@
     },
     {
      "title": "عكري معنى العبادة» وبيان بعض أنواعها",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2684,11 +2699,12 @@
      "bytes": 27231,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "a/akry-mana-alabada-wbyan-bad-anwaaha-29897.txt"
+     "path": "a/akry-mana-alabada-wbyan-bad-anwaaha-29897.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "ال",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2696,7 +2712,8 @@
      "bytes": 343980,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part13",
-     "path": "a/al-16336.txt"
+     "path": "a/al-16336.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "العدل والتوحيد",
@@ -2736,7 +2753,7 @@
     },
     {
      "title": "الامتاءالعرا بي",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2744,7 +2761,8 @@
      "bytes": 438723,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "a/al-amtaalara-by-29905.txt"
+     "path": "a/al-amtaalara-by-29905.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "الانسان الكامل فى معرفة الاواخر والاوائل",
@@ -2856,7 +2874,7 @@
     },
     {
      "title": "العقبمرة الأشعرة 4",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2864,11 +2882,12 @@
      "bytes": 20387,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "a/al-aqbmra-alashara-4-29913.txt"
+     "path": "a/al-aqbmra-alashara-4-29913.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "العقبمرة الأشعرة 4",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2876,7 +2895,8 @@
      "bytes": 19578,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "a/al-aqbmra-alashara-4-29914.txt"
+     "path": "a/al-aqbmra-alashara-4-29914.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "العقد الثمين في معرفة رب العالمين",
@@ -2928,7 +2948,7 @@
     },
     {
      "title": "العقيدة الواسطية",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2936,7 +2956,8 @@
      "bytes": 58523,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "a/al-aqyda-alwastya-29915.txt"
+     "path": "a/al-aqyda-alwastya-29915.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "العقيدة رواية أبي بكر الخلال",
@@ -3143,8 +3164,8 @@
      "path": "a/anys-almmnyn-08842.txt"
     },
     {
-     "title": "Ao 47",
-     "author": "",
+     "title": "مقتطف عربي غير مصنّف رقم 15",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -3152,11 +3173,12 @@
      "bytes": 1550924,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part13",
-     "path": "a/ao-47-16349.txt"
+     "path": "a/ao-47-16349.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "عقائد أهل البيت والرد على المطرفية",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "مجموعة OpenITI، إصدار 2025.1.9",
      "quality": null,
@@ -3164,7 +3186,8 @@
      "bytes": 159178,
      "section": "علوم العقيدة",
      "collection": "openiti-rest-part3",
-     "path": "a/aqad-ahl-albyt-walrd-ala-almtrfya-12226.txt"
+     "path": "a/aqad-ahl-albyt-walrd-ala-almtrfya-12226.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "عقائد السنية",
@@ -3216,7 +3239,7 @@
     },
     {
      "title": "عقيدة الفرقة الناجية أهل السنة والجماعة",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -3224,7 +3247,8 @@
      "bytes": 20415,
      "section": "علوم العقيدة",
      "collection": "wikisource-ar-part2",
-     "path": "a/aqyda-alfrqa-alnajya-ahl-alsna-waljmaaa-03325.txt"
+     "path": "a/aqyda-alfrqa-alnajya-ahl-alsna-waljmaaa-03325.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "عقيدة الفرقة الناجية عقيدة الفرقة الناجية أهل السنة والجماعة",
@@ -3240,7 +3264,7 @@
     },
     {
      "title": "عقيدة السلف وأصحاب الحديث",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -3248,7 +3272,8 @@
      "bytes": 110024,
      "section": "علوم العقيدة",
      "collection": "wikisource-ar-part1",
-     "path": "a/aqyda-alslf-washab-alhdyth-00067.txt"
+     "path": "a/aqyda-alslf-washab-alhdyth-00067.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "عقيدة التوحيد للجيطالي",
@@ -3276,7 +3301,7 @@
     },
     {
      "title": "عقيدة طالبان",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -3284,7 +3309,8 @@
      "bytes": 66974,
      "section": "aqida",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "a/aqyda-talban-34647.txt"
+     "path": "a/aqyda-talban-34647.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "عر",
@@ -3336,7 +3362,7 @@
     },
     {
      "title": "ارس الا نكا زمار التروق تنذيى سروالدر روضنا دوا لسيي نان ا",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -3344,7 +3370,8 @@
      "bytes": 975179,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "a/ars-ala-nka-zmar-altrwq-tndhya-srwaldr-rwdna-dwa-lsyy-nan-a-30845.txt"
+     "path": "a/ars-ala-nka-zmar-altrwq-tndhya-srwaldr-rwdna-dwa-lsyy-nan-a-30845.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "ارطغرل سشجائى نائب الشرعى",
@@ -3456,7 +3483,7 @@
     },
     {
      "title": "اتا عاد الثرال اوس",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -3464,7 +3491,8 @@
      "bytes": 382504,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "a/ata-aad-althral-aws-29934.txt"
+     "path": "a/ata-aad-althral-aws-29934.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Avāʼil al-maqālāt fī al-maz̲āhib va al-mukhtārāt",
@@ -3619,7 +3647,7 @@
     },
     {
      "title": "بلا بي الفضاثل ال رفادقاى",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -3627,7 +3655,8 @@
      "bytes": 359963,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "b/bla-by-alfdathl-al-rfadqaa-29935.txt"
+     "path": "b/bla-by-alfdathl-al-rfadqaa-29935.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "بلقا اسم 4",
@@ -3666,8 +3695,8 @@
      "path": "b/bna-almqala-alfatmya-20256.txt"
     },
     {
-     "title": "”",
-     "author": "",
+     "title": "مقتطف عربي غير مصنّف رقم 16",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -3675,11 +3704,12 @@
      "bytes": 707891,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part13",
-     "path": "b/book-1a3b66fa-16344.txt"
+     "path": "b/book-1a3b66fa-16344.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
-     "title": "`",
-     "author": "",
+     "title": "مقتطف عربي غير مصنّف رقم 17",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -3687,11 +3717,12 @@
      "bytes": 441470,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part15",
-     "path": "b/book-edcc9ffd-26244.txt"
+     "path": "b/book-edcc9ffd-26244.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[Book of prayers for Christians in Arabic]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1750",
      "source": "",
      "quality": null,
@@ -3699,7 +3730,8 @@
      "bytes": 33634,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "b/book-of-prayers-for-christians-in-arabic-09863.txt"
+     "path": "b/book-of-prayers-for-christians-in-arabic-09863.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "بشرح المواقف",
@@ -3746,7 +3778,7 @@
    "files": [
     {
      "title": "[Collection of prayers]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1725",
      "source": "",
      "quality": null,
@@ -3754,11 +3786,12 @@
      "bytes": 25382,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "c/collection-of-prayers-09865.txt"
+     "path": "c/collection-of-prayers-09865.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[Collection of prayers]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1650",
      "source": "",
      "quality": null,
@@ -3766,11 +3799,12 @@
      "bytes": 27509,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "c/collection-of-prayers-09866.txt"
+     "path": "c/collection-of-prayers-09866.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Collection of prayers and charms",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1750",
      "source": "",
      "quality": null,
@@ -3778,11 +3812,12 @@
      "bytes": 121463,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "c/collection-of-prayers-and-charms-09803.txt"
+     "path": "c/collection-of-prayers-and-charms-09803.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[Collection of Sufi writings and prayers]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1797",
      "source": "",
      "quality": null,
@@ -3790,11 +3825,12 @@
      "bytes": 158811,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "c/collection-of-sufi-writings-and-prayers-09864.txt"
+     "path": "c/collection-of-sufi-writings-and-prayers-09864.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[Collection of treatises on Sufism and Islam]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1724",
      "source": "",
      "quality": null,
@@ -3802,11 +3838,12 @@
      "bytes": 579335,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "c/collection-of-treatises-on-sufism-and-islam-09867.txt"
+     "path": "c/collection-of-treatises-on-sufism-and-islam-09867.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Converted by Tiff Combine",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -3814,7 +3851,8 @@
      "bytes": 361123,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part13",
-     "path": "c/converted-by-tiff-combine-16337.txt"
+     "path": "c/converted-by-tiff-combine-16337.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     }
    ]
   },
@@ -3933,7 +3971,7 @@
     },
     {
      "title": "Dalāʼil al khayrāt wa shawāriq al anwār fī dhikr al ṣalāt ʻalá al Nabī al mukhtār دلائل الخيرات و شوارق",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1771",
      "source": "",
      "quality": null,
@@ -3941,7 +3979,8 @@
      "bytes": 81222,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part3",
-     "path": "d/dala-il-al-khayrat-wa-shawariq-al-anwar-fi-dhikr-al-salat-al-08677.txt"
+     "path": "d/dala-il-al-khayrat-wa-shawariq-al-anwar-fi-dhikr-al-salat-al-08677.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Dalāʼil al khayrāt wa shawāriq al anwār fī dhikr al ṣalawāt ʻalá al nabī al mukhtār. دلائل الخيرات و شوارق",
@@ -3957,7 +3996,7 @@
     },
     {
      "title": "Devotional Book",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1700",
      "source": "",
      "quality": null,
@@ -3965,11 +4004,12 @@
      "bytes": 54952,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "d/devotional-book-09808.txt"
+     "path": "d/devotional-book-09808.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Devotional Book",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1783",
      "source": "",
      "quality": null,
@@ -3977,11 +4017,12 @@
      "bytes": 61730,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "d/devotional-book-09809.txt"
+     "path": "d/devotional-book-09809.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Devotional book",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1850",
      "source": "",
      "quality": null,
@@ -3989,11 +4030,12 @@
      "bytes": 44636,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "d/devotional-book-09810.txt"
+     "path": "d/devotional-book-09810.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Devotional book",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1777",
      "source": "",
      "quality": null,
@@ -4001,11 +4043,12 @@
      "bytes": 36196,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "d/devotional-book-09811.txt"
+     "path": "d/devotional-book-09811.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Devotional book",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1800",
      "source": "",
      "quality": null,
@@ -4013,11 +4056,12 @@
      "bytes": 41603,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "d/devotional-book-09812.txt"
+     "path": "d/devotional-book-09812.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Devotional book",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1830",
      "source": "",
      "quality": null,
@@ -4025,11 +4069,12 @@
      "bytes": 27879,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "d/devotional-book-09813.txt"
+     "path": "d/devotional-book-09813.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[Devotional book]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1757",
      "source": "",
      "quality": null,
@@ -4037,11 +4082,12 @@
      "bytes": 48530,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "d/devotional-book-09868.txt"
+     "path": "d/devotional-book-09868.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[Devotional book]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1700",
      "source": "",
      "quality": null,
@@ -4049,11 +4095,12 @@
      "bytes": 154383,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "d/devotional-book-09869.txt"
+     "path": "d/devotional-book-09869.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[Devotional book]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1830",
      "source": "",
      "quality": null,
@@ -4061,7 +4108,8 @@
      "bytes": 30436,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "d/devotional-book-09870.txt"
+     "path": "d/devotional-book-09870.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "دفع شبه التشبيه بأكف التنزيه",
@@ -4252,7 +4300,7 @@
     },
     {
      "title": "E‏ ةطيية اصلبا ثبت و فر ماي ‌الساء",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -4260,7 +4308,8 @@
      "bytes": 446328,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part14",
-     "path": "e/e-atyya-aslba-thbt-w-fr-may-alsa-19067.txt"
+     "path": "e/e-atyya-aslba-thbt-w-fr-may-alsa-19067.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "E CET EY",
@@ -4276,7 +4325,7 @@
     },
     {
      "title": "e لتر‎ 2",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -4284,7 +4333,8 @@
      "bytes": 336854,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "e/e-ltr-2-29912.txt"
+     "path": "e/e-ltr-2-29912.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     }
    ]
   },
@@ -4319,7 +4369,7 @@
     },
     {
      "title": "الفصل الثاني",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -4327,7 +4377,8 @@
      "bytes": 349980,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "f/al-fsl-althany-29898.txt"
+     "path": "f/al-fsl-althany-29898.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "الفصول المهمة فى تاليف الامة ويليها الكلمة الغراء فى تفضيل",
@@ -4343,7 +4394,7 @@
     },
     {
      "title": "f A r",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -4351,7 +4402,8 @@
      "bytes": 73144,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "f/f-a-r-29910.txt"
+     "path": "f/f-a-r-29910.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "فائق المقال في الحديث والرجال",
@@ -4379,7 +4431,7 @@
     },
     {
      "title": "فإرس الا نكا زمار التوري دي مر الدر رويضا وا لسطر نامر ا",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -4387,7 +4439,8 @@
      "bytes": 974252,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "f/firs-ala-nka-zmar-altwry-dy-mr-aldr-rwyda-wa-lstr-namr-a-29889.txt"
+     "path": "f/firs-ala-nka-zmar-altwry-dy-mr-aldr-rwyda-wa-lstr-namr-a-29889.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "فن الزواج",
@@ -4427,7 +4480,7 @@
     },
     {
      "title": "فرق الشيعة للنوبختي",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -4435,11 +4488,12 @@
      "bytes": 159809,
      "section": "علوم العقيدة",
      "collection": "wikisource-ar-part1",
-     "path": "f/frq-alshyaa-llnwbkhty-00069.txt"
+     "path": "f/frq-alshyaa-llnwbkhty-00069.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "فرق الشيعة للقمي",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -4447,7 +4501,8 @@
      "bytes": 209725,
      "section": "علوم العقيدة",
      "collection": "wikisource-ar-part1",
-     "path": "f/frq-alshyaa-llqmy-00068.txt"
+     "path": "f/frq-alshyaa-llqmy-00068.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "فصل في أن دين الأنبياء واحد",
@@ -4499,7 +4554,7 @@
     },
     {
      "title": "فتاوى النبي في العقيدة 01",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -4507,7 +4562,8 @@
      "bytes": 1247017,
      "section": "aqida",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "f/ftawa-alnby-fy-alaqyda-01-34648.txt"
+     "path": "f/ftawa-alnby-fy-alaqyda-01-34648.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "فتنة الوهابية",
@@ -4542,7 +4598,7 @@
     },
     {
      "title": "غ",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -4550,7 +4606,8 @@
      "bytes": 436896,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part14",
-     "path": "g/gh-19069.txt"
+     "path": "g/gh-19069.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Ghanā'im al ayyām fī masā'il al ḥalāl wa al ḥarām",
@@ -4825,7 +4882,7 @@
     },
     {
      "title": "Hādhā kitāb munyat al muṣallī. هذا كتاب منية المصلي",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1747",
      "source": "",
      "quality": null,
@@ -4833,7 +4890,8 @@
      "bytes": 230840,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "h/hadha-kitab-munyat-al-musalli-hdha-ktab-mnya-almsly-09821.txt"
+     "path": "h/hadha-kitab-munyat-al-musalli-hdha-ktab-mnya-almsly-09821.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Hādhā kitāb shumūs al anwār wa kunūz al asrār",
@@ -5197,7 +5255,7 @@
     },
     {
      "title": "هداية المسترشدين في علم الكلام الأشعري لأبي بكر الباقلاني",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -5205,7 +5263,8 @@
      "bytes": 1345475,
      "section": "aqida",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "h/hdaya-almstrshdyn-fy-alm-alklam-alashary-laby-bkr-albaqlany-37076.txt"
+     "path": "h/hdaya-almstrshdyn-fy-alm-alklam-alashary-laby-bkr-albaqlany-37076.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "هذا الكتاب المسمى بكمال الدين واتمام النعمة فى اثب الحيرة",
@@ -5804,7 +5863,7 @@
     },
     {
      "title": "الإيمان عند السلف وعلاقته بالعمل",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -5812,11 +5871,12 @@
      "bytes": 704593,
      "section": "aqida",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "i/al-iyman-and-alslf-walaqth-balaml-35586.txt"
+     "path": "i/al-iyman-and-alslf-walaqth-balaml-35586.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "الإيمان باليوم الآخر",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -5824,7 +5884,8 @@
      "bytes": 660689,
      "section": "aqida",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "i/al-iyman-balywm-alakhr-40616.txt"
+     "path": "i/al-iyman-balywm-alakhr-40616.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "الإيقاظ من الهجعة بالبرهان على الرجعة",
@@ -6579,7 +6640,7 @@
     },
     {
      "title": "ج",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -6587,11 +6648,12 @@
      "bytes": 351738,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part15",
-     "path": "j/j-26245.txt"
+     "path": "j/j-26245.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "جا ا",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -6599,7 +6661,8 @@
      "bytes": 1082871,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "j/ja-a-30853.txt"
+     "path": "j/ja-a-30853.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "جامع المسائل لابن تيمية ط عالم الفوائد - المجموعة الرابعة جامع المسائل - المجموعة الأولى جامع المسائل -",
@@ -6826,7 +6889,7 @@
     },
     {
      "title": "كاب التوحيد",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -6834,7 +6897,8 @@
      "bytes": 875948,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part13",
-     "path": "k/kab-altwhyd-16333.txt"
+     "path": "k/kab-altwhyd-16333.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Kadımīr haşiyesi yi Lārī",
@@ -7018,7 +7082,7 @@
     },
     {
      "title": "Kitāb Ṣalawāt al nahārīyah. كتاب صلوات النهارية",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1700",
      "source": "",
      "quality": null,
@@ -7026,7 +7090,8 @@
      "bytes": 71846,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "k/kitab-salawat-al-nahariyah-ktab-slwat-alnharya-09838.txt"
+     "path": "k/kitab-salawat-al-nahariyah-ktab-slwat-alnharya-09838.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Kitāb Tahdhīb al akhlāq wa taṭhīr al aʻrāq",
@@ -7126,7 +7191,7 @@
     },
     {
      "title": "كتاب",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -7134,11 +7199,12 @@
      "bytes": 134519,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part12",
-     "path": "k/ktab-17468.txt"
+     "path": "k/ktab-17468.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -7146,11 +7212,12 @@
      "bytes": 3993977,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part15",
-     "path": "k/ktab-26243.txt"
+     "path": "k/ktab-26243.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -7158,11 +7225,12 @@
      "bytes": 134428,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "k/ktab-29887.txt"
+     "path": "k/ktab-29887.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -7170,11 +7238,12 @@
      "bytes": 3706952,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "k/ktab-29888.txt"
+     "path": "k/ktab-29888.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -7182,11 +7251,12 @@
      "bytes": 673910,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "k/ktab-29890.txt"
+     "path": "k/ktab-29890.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -7194,11 +7264,12 @@
      "bytes": 28404,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "k/ktab-29894.txt"
+     "path": "k/ktab-29894.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -7206,11 +7277,12 @@
      "bytes": 52457,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "k/ktab-29907.txt"
+     "path": "k/ktab-29907.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -7218,7 +7290,8 @@
      "bytes": 58223,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "k/ktab-29942.txt"
+     "path": "k/ktab-29942.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب",
@@ -7234,7 +7307,7 @@
     },
     {
      "title": "كتاب",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -7242,11 +7315,12 @@
      "bytes": 32067,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "k/ktab-30842.txt"
+     "path": "k/ktab-30842.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -7254,11 +7328,12 @@
      "bytes": 136310,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "k/ktab-30843.txt"
+     "path": "k/ktab-30843.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -7266,11 +7341,12 @@
      "bytes": 5188975,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "k/ktab-30844.txt"
+     "path": "k/ktab-30844.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -7278,11 +7354,12 @@
      "bytes": 789247,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "k/ktab-30848.txt"
+     "path": "k/ktab-30848.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -7290,7 +7367,8 @@
      "bytes": 77127,
      "section": "علوم العقيدة",
      "collection": "الدفعة العربية الإضافية",
-     "path": "k/ktab-31760.txt"
+     "path": "k/ktab-31760.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب الابريز الذى تلقاه نجم العرفان الحافظ سيدى احمد ب عبد",
@@ -8549,7 +8627,7 @@
     },
     {
      "title": "(لا-تفال برس لسن",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -8557,11 +8635,12 @@
      "bytes": 92494,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part13",
-     "path": "l/la-tfal-brs-lsn-16338.txt"
+     "path": "l/la-tfal-brs-lsn-16338.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "لاقي ممه",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -8569,7 +8648,8 @@
      "bytes": 1606042,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part13",
-     "path": "l/laqy-mmh-16345.txt"
+     "path": "l/laqy-mmh-16345.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "لاشر ف اليف اللامة الغطر ف اللاصولى الحقق ال ر ك سيدى",
@@ -8585,7 +8665,7 @@
     },
     {
      "title": "للها -",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -8593,7 +8673,8 @@
      "bytes": 225418,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "l/llha-29920.txt"
+     "path": "l/llha-29920.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "لمعة الاعتقاد لمعة الاعتقاد الهادي إلى سبيل الرشاد",
@@ -8609,7 +8690,7 @@
     },
     {
      "title": "لسماحة الشيخ العلامة عبد العزيز بن عبد الله بن محمد آل الشيخ",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -8617,11 +8698,12 @@
      "bytes": 262916,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part13",
-     "path": "l/lsmaha-alshykh-alalama-abd-alazyz-bn-abd-allh-bn-mhmd-al-als-16351.txt"
+     "path": "l/lsmaha-alshykh-alalama-abd-alazyz-bn-abd-allh-bn-mhmd-al-als-16351.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "لوم 8 ال 6",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -8629,7 +8711,8 @@
      "bytes": 244641,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "l/lwm-8-al-6-29940.txt"
+     "path": "l/lwm-8-al-6-29940.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "لظ کف مہ کہ کے ر کے کے کپ ا و کہ د ہب کہ که کہ که کے ل ےک کے کد ہے کے کے سق چ کہ رق کہ لھ کہ کے ل بک کے کہ بک",
@@ -9108,7 +9191,7 @@
     },
     {
      "title": "المؤلف الشيخ كاشف الغطاء",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "١5١",
      "source": "",
      "quality": null,
@@ -9116,7 +9199,8 @@
      "bytes": 828288,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "m/al-mlf-alshykh-kashf-alghta-29900.txt"
+     "path": "m/al-mlf-alshykh-kashf-alghta-29900.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "الملكة العريةالسحوديه",
@@ -9336,7 +9420,7 @@
     },
     {
      "title": "مد حامد الفقى",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -9344,11 +9428,12 @@
      "bytes": 261963,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "m/md-hamd-alfqa-29899.txt"
+     "path": "m/md-hamd-alfqa-29899.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "مذكرة مادة",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -9356,7 +9441,8 @@
      "bytes": 78298,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "m/mdhkra-mada-29941.txt"
+     "path": "m/mdhkra-mada-29941.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "محمد بن أحمد بن سالم بن سليمان السفاريني",
@@ -9528,7 +9614,7 @@
     },
     {
      "title": "ملحق بالملال ٦‏ من سنة ٠٠‏",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -9536,11 +9622,12 @@
      "bytes": 332469,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "m/mlhq-balmlal-6-mn-sna-00-29921.txt"
+     "path": "m/mlhq-balmlal-6-mn-sna-00-29921.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "من العقيدة الى الثورة أجزاء5 - حسن حنفي",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -9548,7 +9635,8 @@
      "bytes": 1948972,
      "section": "aqida",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/mn-alaqyda-ala-althwra-ajza5-hsn-hnfy-39384.txt"
+     "path": "m/mn-alaqyda-ala-althwra-ajza5-hsn-hnfy-39384.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "من مؤلفات ابن كثير",
@@ -9828,7 +9916,7 @@
     },
     {
      "title": "موقفه مما يُنافي توحيد الألوهية أو يقدح فيه",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -9836,7 +9924,8 @@
      "bytes": 50996,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "m/mwqfh-mma-ynafy-twhyd-alalwhya-aw-yqdh-fyh-29896.txt"
+     "path": "m/mwqfh-mma-ynafy-twhyd-alalwhya-aw-yqdh-fyh-29896.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "موسوعة مواقف السلف في العقيدة والمنهج والتربية أكثر من موقف لأكثر من عالم على مدى قرنا",
@@ -9967,7 +10056,7 @@
     },
     {
      "title": "النور الأسنى فى شرح أسماء الله الحسنى",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -9975,11 +10064,12 @@
      "bytes": 472631,
      "section": "علوم العقيدة",
      "collection": "wikisource-ar-part1",
-     "path": "n/al-nwr-alasna-fa-shrh-asma-allh-alhsna-00065.txt"
+     "path": "n/al-nwr-alasna-fa-shrh-asma-allh-alhsna-00065.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
-     "title": "N 63",
-     "author": "",
+     "title": "مقتطف عربي غير مصنّف رقم 18",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -9987,7 +10077,8 @@
      "bytes": 555864,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "n/n-63-29936.txt"
+     "path": "n/n-63-29936.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "ناصر الطلاب",
@@ -10027,7 +10118,7 @@
     },
     {
      "title": "نه دیرم رع",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -10035,7 +10126,8 @@
      "bytes": 750014,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "n/nh-d-rm-ra-29906.txt"
+     "path": "n/nh-d-rm-ra-29906.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "نهاية الارشاد الى احتفال الميلاد",
@@ -10099,7 +10191,7 @@
     },
     {
      "title": "نم",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -10107,7 +10199,8 @@
      "bytes": 25262,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part12",
-     "path": "n/nm-17466.txt"
+     "path": "n/nm-17466.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "نقض الإمام عثمان بن سعيد الدارمي على المريسي الجهمي العنيد نقض الإمام أبي سعيد عثمان بن سعيد",
@@ -10135,7 +10228,7 @@
     },
     {
      "title": "Nuskhat al sijill alladhī wujida muʻallaqan ʻalá al mashāhid fī ghaybat Mawlānā al Imām al Ḥākim",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1500",
      "source": "",
      "quality": null,
@@ -10143,7 +10236,8 @@
      "bytes": 130619,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "n/nuskhat-al-sijill-alladhi-wujida-mu-allaqan-ala-al-mashahid-09851.txt"
+     "path": "n/nuskhat-al-sijill-alladhi-wujida-mu-allaqan-ala-al-mashahid-09851.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "نونية القحطاني",
@@ -10190,7 +10284,7 @@
    "files": [
     {
      "title": "o2",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -10198,11 +10292,12 @@
      "bytes": 698965,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part15",
-     "path": "o/o2-26247.txt"
+     "path": "o/o2-26247.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "oD",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -10210,7 +10305,8 @@
      "bytes": 785555,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "o/od-29909.txt"
+     "path": "o/od-29909.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     }
    ]
   },
@@ -10233,7 +10329,7 @@
     },
     {
      "title": "Prayers for the month of Rajab",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1700",
      "source": "",
      "quality": null,
@@ -10241,7 +10337,8 @@
      "bytes": 46453,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "p/prayers-for-the-month-of-rajab-09852.txt"
+     "path": "p/prayers-for-the-month-of-rajab-09852.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     }
    ]
   },
@@ -10288,7 +10385,7 @@
     },
     {
      "title": "قَْ شَرْح 2 كتاب الاسْتقامَة",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -10296,7 +10393,8 @@
      "bytes": 1704640,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "q/q-shrh-2-ktab-alastqama-29943.txt"
+     "path": "q/q-shrh-2-ktab-alastqama-29943.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "قاضى مير على الهداية",
@@ -10372,7 +10470,7 @@
     },
     {
      "title": "[Questions and answers on Christianity]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1800",
      "source": "",
      "quality": null,
@@ -10380,11 +10478,12 @@
      "bytes": 218116,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "q/questions-and-answers-on-christianity-09875.txt"
+     "path": "q/questions-and-answers-on-christianity-09875.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[Qurʼān selections and prayers]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1700",
      "source": "",
      "quality": null,
@@ -10392,7 +10491,8 @@
      "bytes": 20933,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "q/qur-an-selections-and-prayers-09876.txt"
+     "path": "q/qur-an-selections-and-prayers-09876.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Qutb al Irshad (Arabic)",
@@ -10547,7 +10647,7 @@
     },
     {
      "title": "ر نا ترا تمده لین",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -10555,7 +10655,8 @@
      "bytes": 2828031,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part13",
-     "path": "r/r-na-tra-tmdh-l-n-16353.txt"
+     "path": "r/r-na-tra-tmdh-l-n-16353.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Rasāʼil Ibn Kamāl",
@@ -10890,7 +10991,7 @@
     },
     {
      "title": "al Ṣaḥīfah al kāmilah",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1702",
      "source": "",
      "quality": null,
@@ -10898,7 +10999,8 @@
      "bytes": 155443,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part3",
-     "path": "s/al-sahifah-al-kamilah-08731.txt"
+     "path": "s/al-sahifah-al-kamilah-08731.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "al Ṣaḥīfah al Sajjādīyah",
@@ -11046,7 +11148,7 @@
     },
     {
      "title": "السراب - قدرية حسين (Hathi njp.32101065409524)",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -11054,7 +11156,8 @@
      "bytes": 46131,
      "section": "علوم العقيدة",
      "collection": "wikisource-ar-part1",
-     "path": "s/al-srab-qdrya-hsyn-hathi-njp-32101065409524-00064.txt"
+     "path": "s/al-srab-qdrya-hsyn-hathi-njp-32101065409524-00064.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "الصواعق الإلهية في الرد على الوهابية",
@@ -11094,7 +11197,7 @@
     },
     {
      "title": "سے",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -11102,7 +11205,8 @@
      "bytes": 527089,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "s/s-29933.txt"
+     "path": "s/s-29933.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "سبي ( aT‏",
@@ -11226,7 +11330,7 @@
     },
     {
      "title": "سهل في التوحيد والعقيدة.pdf",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -11234,7 +11338,8 @@
      "bytes": 2291936,
      "section": "aqida",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "s/shl-fy-altwhyd-walaqyda-pdf-37048.txt"
+     "path": "s/shl-fy-altwhyd-walaqyda-pdf-37048.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "شمس الهداية ردا على من ضل بقوله ان علمه تعال عدومات",
@@ -11646,7 +11751,7 @@
     },
     {
      "title": "سرهفلا",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -11654,7 +11759,8 @@
      "bytes": 45512,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part13",
-     "path": "s/srhfla-16335.txt"
+     "path": "s/srhfla-16335.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "سرور أهل الإيمان في علامات ظهور صاحب الزمان (عج)",
@@ -11670,7 +11776,7 @@
     },
     {
      "title": "ستة مقالات من كتاب تحرير الاوقليدس (1824) - الطوسي",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -11678,7 +11784,8 @@
      "bytes": 174783,
      "section": "علوم العقيدة",
      "collection": "wikisource-ar-part1",
-     "path": "s/sta-mqalat-mn-ktab-thryr-alawqlyds-1824-altwsy-00066.txt"
+     "path": "s/sta-mqalat-mn-ktab-thryr-alawqlyds-1824-altwsy-00066.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Streitschrift des Gazali gegen die Batinijja sekte",
@@ -11694,7 +11801,7 @@
     },
     {
      "title": "سيل موسا فِوموْْنَاتِمعَالي شيخ 0)",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -11702,7 +11809,8 @@
      "bytes": 1171573,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part13",
-     "path": "s/syl-mwsa-fwmwnatmaaly-shykh-0-16334.txt"
+     "path": "s/syl-mwsa-fwmwnatmaaly-shykh-0-16334.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     }
    ]
   },
@@ -11821,7 +11929,7 @@
     },
     {
      "title": "التوضيح عن توحيد الخلاق في جواب أهل العراق",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -11829,7 +11937,8 @@
      "bytes": 1231318,
      "section": "علوم العقيدة",
      "collection": "wikisource-ar-part1",
-     "path": "t/al-twdyh-an-twhyd-alkhlaq-fy-jwab-ahl-alaraq-00062.txt"
+     "path": "t/al-twdyh-an-twhyd-alkhlaq-fy-jwab-ahl-alaraq-00062.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "التوحيد لابن رجب - ت شاهين كتاب التوحيد كتاب التوحيد",
@@ -11845,7 +11954,7 @@
     },
     {
      "title": "التوحيد وأهميته وفضله",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1436",
      "source": "https://archive.org/details/abuhamoodscientificlibrary_20141026",
      "quality": 0.24,
@@ -11853,7 +11962,8 @@
      "bytes": 37332,
      "section": "علوم العقيدة",
      "collection": "library-part4",
-     "path": "t/al-twhyd-wahmyth-wfdlh-24391.txt"
+     "path": "t/al-twhyd-wahmyth-wfdlh-24391.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "التوحيد والتثليث",
@@ -11881,7 +11991,7 @@
     },
     {
      "title": "` کت ندا ےک اا 2",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -11889,7 +11999,8 @@
      "bytes": 208199,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "t/t-nda-aa-2-29931.txt"
+     "path": "t/t-nda-aa-2-29931.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Ta'līqah muta'allagah bi al Qawānīn",
@@ -11965,7 +12076,7 @@
     },
     {
      "title": "تحححد",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -11973,7 +12084,8 @@
      "bytes": 1101706,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part13",
-     "path": "t/thhhd-16342.txt"
+     "path": "t/thhhd-16342.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تحريك الاقليد في فتح باب التوحيد",
@@ -12267,7 +12379,7 @@
     },
     {
      "title": "و",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -12275,11 +12387,12 @@
      "bytes": 119656,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "w/w-29903.txt"
+     "path": "w/w-29903.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "وژ اة الات انقو ی ورلا",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -12287,7 +12400,8 @@
      "bytes": 91055,
      "section": "علوم العقيدة",
      "collection": "arabic-library-part14",
-     "path": "w/w-aa-alat-anqw-wrla-19061.txt"
+     "path": "w/w-aa-alat-anqw-wrla-19061.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "وی عرف ر",
@@ -12303,7 +12417,7 @@
     },
     {
      "title": "کو تق",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -12311,11 +12425,12 @@
      "bytes": 587926,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "w/w-tq-29925.txt"
+     "path": "w/w-tq-29925.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "we",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -12323,7 +12438,8 @@
      "bytes": 107852,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "w/we-29944.txt"
+     "path": "w/we-29944.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "وهو قصة الرية الفكرية وانطلاق العقل البشري من قيود",
@@ -12394,7 +12510,7 @@
     },
     {
      "title": "يت 1",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -12402,7 +12518,8 @@
      "bytes": 160730,
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
-     "path": "y/yt-1-29891.txt"
+     "path": "y/yt-1-29891.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     }
    ]
   },
@@ -12413,7 +12530,7 @@
    "files": [
     {
      "title": "Ziyārat i ʻĀshūrāʼ",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1750",
      "source": "",
      "quality": null,
@@ -12421,7 +12538,8 @@
      "bytes": 39236,
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part2",
-     "path": "z/ziyarat-i-ashura-09861.txt"
+     "path": "z/ziyarat-i-ashura-09861.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Zubdat al uṣūl",
