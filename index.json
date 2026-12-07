@@ -3,16 +3,16 @@
  "description": "مكتبة عربية: علوم العقيدة - نصوص UTF-8",
  "generated": "2026-12-07",
  "source": "نصوص عربية بصيغة UTF-8 من archive.org (نسخ OCR لطبعات قبل 1930 في الغالب)، ومجموعة OpenITI (مشروع KITAB)، وويكي مصدر، ومشروع Constitute للدستابات. تجميع: مكتبة أبو، دفعة 7 ديسمبر 2026.",
- "total_books": 1013,
- "total_bytes": 847091596,
+ "total_books": 1014,
+ "total_bytes": 847168723,
  "quality_note": "مؤشر جودة القراءة (0-1) مقتبس من فحص OCR في المصدر؛ كل الكتب التي لها مؤشر أقل من 0.5. الكتب بدون مؤشر نصوص كاملة من OpenITI أو ويكي مصدر أو نصوص رسمية.",
  "books_with_quality_index": 183,
  "books_quality_below_0_5": 183,
  "sections": [
   {
    "name": "علوم العقيدة",
-   "books": 1013,
-   "bytes": 847091596,
+   "books": 1014,
+   "bytes": 847168723,
    "files": [
     {
      "title": "'Uddat al dā'ī wa najāh al sā'ī",
@@ -7743,6 +7743,16 @@
      "chars": 2272681,
      "bytes": 3993977,
      "path": "علوم العقيدة/كتاب (142).txt"
+    },
+    {
+     "title": "كتاب",
+     "author": "",
+     "year": "",
+     "source": "",
+     "quality": null,
+     "chars": 43699,
+     "bytes": 77127,
+     "path": "علوم العقيدة/كتاب (39).txt"
     },
     {
      "title": "كتاب",
