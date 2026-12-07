@@ -3,8 +3,8 @@
  "description": "مكتبة عربية: علوم العقيدة - نصوص UTF-8",
  "generated": "2026-12-07",
  "source": "نصوص عربية بصيغة UTF-8 من archive.org (نسخ OCR لطبعات قبل 1930 في الغالب)، ومجموعة OpenITI (مشروع KITAB)، وويكي مصدر، ومشروع Constitute للدستابات. تجميع: مكتبة أبو، دفعة 7 ديسمبر 2026.",
- "total_books": 1014,
- "total_bytes": 847168723,
+ "total_books": 1021,
+ "total_bytes": 855434379,
  "layout": "مستويين: مجلد لكل حرف لاتيني (a-z) فيه الكتب اللي اسم ملفها اللاتيني يبدأ بالحرف ده بعد شيل البادئة al-. الكتب اللي اسمها مش لاتيني تتجمع في مجلد _. اسم الملف: slug لاتيني من العنوان + رقم الكتاب الفريد (5 أرقام) يمنع أي تصادم. العنوان والمؤلف بالعربي كاملين في index.json.",
  "quality_note": "مؤشر جودة القراءة (0-1) مقتبس من فحص OCR في المصدر؛ كل الكتب التي لها مؤشر أقل من 0.5. الكتب بدون مؤشر نصوص كاملة من OpenITI أو ويكي مصدر أو نصوص رسمية.",
  "books_with_quality_index": 183,
@@ -2323,8 +2323,8 @@
   },
   {
    "name": "a",
-   "books": 98,
-   "bytes": 50114512,
+   "books": 99,
+   "bytes": 50181486,
    "files": [
     {
      "title": "ا",
@@ -3273,6 +3273,18 @@
      "section": "علوم العقيدة",
      "collection": "openiti-rest-part5",
      "path": "a/aqyda-altwhyd-mhqqa-aqyda-altwhyd-mhqqa-lamrw-bn-jmya-12975.txt"
+    },
+    {
+     "title": "عقيدة طالبان",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 37179,
+     "bytes": 66974,
+     "section": "aqida",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/aqyda-talban-34647.txt"
     },
     {
      "title": "عر",
@@ -4278,8 +4290,8 @@
   },
   {
    "name": "f",
-   "books": 18,
-   "bytes": 5936235,
+   "books": 19,
+   "bytes": 7183252,
    "files": [
     {
      "title": "al Fiṭrah al salīmah",
@@ -4486,6 +4498,18 @@
      "path": "f/fsws-alhkm-almtrjm-baltrjma-alhndya-almwswm-bas-alqdm-08923.txt"
     },
     {
+     "title": "فتاوى النبي في العقيدة 01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 721546,
+     "bytes": 1247017,
+     "section": "aqida",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "f/ftawa-alnby-fy-alaqyda-01-34648.txt"
+    },
+    {
      "title": "فتنة الوهابية",
      "author": "أحمد زيني دحلان",
      "year": "",
@@ -4592,8 +4616,8 @@
   },
   {
    "name": "h",
-   "books": 89,
-   "bytes": 65441059,
+   "books": 90,
+   "bytes": 66786534,
    "files": [
     {
      "title": "al Hashiyah al Khaliliyah 'ala 'Uddat al usul",
@@ -5172,6 +5196,18 @@
      "path": "h/hawashi-kashifah-an-ghawashi-ala-sharh-al-hidayah-09826.txt"
     },
     {
+     "title": "هداية المسترشدين في علم الكلام الأشعري لأبي بكر الباقلاني",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 761558,
+     "bytes": 1345475,
+     "section": "aqida",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "h/hdaya-almstrshdyn-fy-alm-alklam-alashary-laby-bkr-albaqlany-37076.txt"
+    },
+    {
      "title": "هذا الكتاب المسمى بكمال الدين واتمام النعمة فى اثب الحيرة",
      "author": "ابن بابويه القمي، محمد بن علي",
      "year": "1883",
@@ -5667,8 +5703,8 @@
   },
   {
    "name": "i",
-   "books": 17,
-   "bytes": 13286800,
+   "books": 19,
+   "bytes": 14652082,
    "files": [
     {
      "title": "al Iḥtijāj ʻalá ahl al lajāj",
@@ -5765,6 +5801,30 @@
      "section": "علوم العقيدة",
      "collection": "islamic-delta-part2",
      "path": "i/al-ithna-ashrya-20230.txt"
+    },
+    {
+     "title": "الإيمان عند السلف وعلاقته بالعمل",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 401125,
+     "bytes": 704593,
+     "section": "aqida",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "i/al-iyman-and-alslf-walaqth-balaml-35586.txt"
+    },
+    {
+     "title": "الإيمان باليوم الآخر",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 386995,
+     "bytes": 660689,
+     "section": "aqida",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "i/al-iyman-balywm-alakhr-40616.txt"
     },
     {
      "title": "الإيقاظ من الهجعة بالبرهان على الرجعة",
@@ -8587,8 +8647,8 @@
   },
   {
    "name": "m",
-   "books": 99,
-   "bytes": 148805391,
+   "books": 100,
+   "bytes": 150754363,
    "files": [
     {
      "title": "al Manār. v.1",
@@ -9477,6 +9537,18 @@
      "section": "علوم العقيدة",
      "collection": "أجزاء المكتبة 16-19",
      "path": "m/mlhq-balmlal-6-mn-sna-00-29921.txt"
+    },
+    {
+     "title": "من العقيدة الى الثورة أجزاء5 - حسن حنفي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1104944,
+     "bytes": 1948972,
+     "section": "aqida",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mn-alaqyda-ala-althwra-ajza5-hsn-hnfy-39384.txt"
     },
     {
      "title": "من مؤلفات ابن كثير",
@@ -10789,8 +10861,8 @@
   },
   {
    "name": "s",
-   "books": 69,
-   "bytes": 80006474,
+   "books": 70,
+   "bytes": 82298410,
    "files": [
     {
      "title": "السعادة لابن مسكويه فى فلسفة الاخلاق",
@@ -11151,6 +11223,18 @@
      "section": "علوم العقيدة",
      "collection": "archive-ar-pd-part3",
      "path": "s/shjra-alkwn-08891.txt"
+    },
+    {
+     "title": "سهل في التوحيد والعقيدة.pdf",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1310599,
+     "bytes": 2291936,
+     "section": "aqida",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/shl-fy-altwhyd-walaqyda-pdf-37048.txt"
     },
     {
      "title": "شمس الهداية ردا على من ضل بقوله ان علمه تعال عدومات",
